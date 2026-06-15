@@ -1,0 +1,523 @@
+                                      1 ;--------------------------------------------------------
+                                      2 ; File Created by SDCC : free open source ISO C Compiler 
+                                      3 ; Version 4.4.0 #14620 (Linux)
+                                      4 ;--------------------------------------------------------
+                                      5 	.module stm8s_it
+                                      6 	.optsdcc -mstm8
+                                      7 	
+                                      8 ;--------------------------------------------------------
+                                      9 ; Public variables in this module
+                                     10 ;--------------------------------------------------------
+                                     11 	.globl _TIM4_ClearFlag
+                                     12 	.globl _TIM3_ClearFlag
+                                     13 	.globl _GPIO_WriteReverse
+                                     14 	.globl _GPIO_WriteHigh
+                                     15 	.globl _ledpointer
+                                     16 	.globl _TRAP_IRQHandler
+                                     17 	.globl _TLI_IRQHandler
+                                     18 	.globl _AWU_IRQHandler
+                                     19 	.globl _CLK_IRQHandler
+                                     20 	.globl _EXTI_PORTA_IRQHandler
+                                     21 	.globl _EXTI_PORTB_IRQHandler
+                                     22 	.globl _EXTI_PORTC_IRQHandler
+                                     23 	.globl _EXTI_PORTD_IRQHandler
+                                     24 	.globl _EXTI_PORTE_IRQHandler
+                                     25 	.globl _CAN_RX_IRQHandler
+                                     26 	.globl _CAN_TX_IRQHandler
+                                     27 	.globl _SPI_IRQHandler
+                                     28 	.globl _TIM1_UPD_OVF_TRG_BRK_IRQHandler
+                                     29 	.globl _TIM1_CAP_COM_IRQHandler
+                                     30 	.globl _TIM2_UPD_OVF_BRK_IRQHandler
+                                     31 	.globl _TIM2_CAP_COM_IRQHandler
+                                     32 	.globl _TIM3_UPD_OVF_BRK_IRQHandler
+                                     33 	.globl _TIM3_CAP_COM_IRQHandler
+                                     34 	.globl _UART1_TX_IRQHandler
+                                     35 	.globl _UART1_RX_IRQHandler
+                                     36 	.globl _I2C_IRQHandler
+                                     37 	.globl _UART3_TX_IRQHandler
+                                     38 	.globl _UART3_RX_IRQHandler
+                                     39 	.globl _ADC2_IRQHandler
+                                     40 	.globl _TIM4_UPD_OVF_IRQHandler
+                                     41 	.globl _EEPROM_EEC_IRQHandler
+                                     42 ;--------------------------------------------------------
+                                     43 ; ram data
+                                     44 ;--------------------------------------------------------
+                                     45 	.area DATA
+      000000                         46 _ledpointer::
+      000000                         47 	.ds 1
+                                     48 ;--------------------------------------------------------
+                                     49 ; ram data
+                                     50 ;--------------------------------------------------------
+                                     51 	.area INITIALIZED
+                                     52 ;--------------------------------------------------------
+                                     53 ; absolute external ram data
+                                     54 ;--------------------------------------------------------
+                                     55 	.area DABS (ABS)
+                                     56 
+                                     57 ; default segment ordering for linker
+                                     58 	.area HOME
+                                     59 	.area GSINIT
+                                     60 	.area GSFINAL
+                                     61 	.area CONST
+                                     62 	.area INITIALIZER
+                                     63 	.area CODE
+                                     64 
+                                     65 ;--------------------------------------------------------
+                                     66 ; global & static initialisations
+                                     67 ;--------------------------------------------------------
+                                     68 	.area HOME
+                                     69 	.area GSINIT
+                                     70 	.area GSFINAL
+                                     71 	.area GSINIT
+                                     72 ;--------------------------------------------------------
+                                     73 ; Home
+                                     74 ;--------------------------------------------------------
+                                     75 	.area HOME
+                                     76 	.area HOME
+                                     77 ;--------------------------------------------------------
+                                     78 ; code
+                                     79 ;--------------------------------------------------------
+                                     80 	.area CODE
+                                     81 ;	src/stm8s_it.c: 69: INTERRUPT_HANDLER_TRAP(TRAP_IRQHandler)
+                                     82 ; genLabel
+                                     83 ;	-----------------------------------------
+                                     84 ;	 function TRAP_IRQHandler
+                                     85 ;	-----------------------------------------
+                                     86 ;	Register assignment is optimal.
+                                     87 ;	Stack space usage: 0 bytes.
+      000000                         88 _TRAP_IRQHandler:
+                                     89 ;	src/stm8s_it.c: 74: }
+                                     90 ; genLabel
+      000000                         91 00101$:
+                                     92 ; genEndFunction
+      000000 80               [11]   93 	iret
+                                     94 ;	src/stm8s_it.c: 80: INTERRUPT_HANDLER(TLI_IRQHandler, 0)
+                                     95 ; genLabel
+                                     96 ;	-----------------------------------------
+                                     97 ;	 function TLI_IRQHandler
+                                     98 ;	-----------------------------------------
+                                     99 ;	Register assignment is optimal.
+                                    100 ;	Stack space usage: 0 bytes.
+      000001                        101 _TLI_IRQHandler:
+                                    102 ;	src/stm8s_it.c: 85: }
+                                    103 ; genLabel
+      000001                        104 00101$:
+                                    105 ; genEndFunction
+      000001 80               [11]  106 	iret
+                                    107 ;	src/stm8s_it.c: 92: INTERRUPT_HANDLER(AWU_IRQHandler, 1)
+                                    108 ; genLabel
+                                    109 ;	-----------------------------------------
+                                    110 ;	 function AWU_IRQHandler
+                                    111 ;	-----------------------------------------
+                                    112 ;	Register assignment is optimal.
+                                    113 ;	Stack space usage: 0 bytes.
+      000002                        114 _AWU_IRQHandler:
+                                    115 ;	src/stm8s_it.c: 97: }
+                                    116 ; genLabel
+      000002                        117 00101$:
+                                    118 ; genEndFunction
+      000002 80               [11]  119 	iret
+                                    120 ;	src/stm8s_it.c: 104: INTERRUPT_HANDLER(CLK_IRQHandler, 2)
+                                    121 ; genLabel
+                                    122 ;	-----------------------------------------
+                                    123 ;	 function CLK_IRQHandler
+                                    124 ;	-----------------------------------------
+                                    125 ;	Register assignment is optimal.
+                                    126 ;	Stack space usage: 0 bytes.
+      000003                        127 _CLK_IRQHandler:
+                                    128 ;	src/stm8s_it.c: 109: }
+                                    129 ; genLabel
+      000003                        130 00101$:
+                                    131 ; genEndFunction
+      000003 80               [11]  132 	iret
+                                    133 ;	src/stm8s_it.c: 116: INTERRUPT_HANDLER(EXTI_PORTA_IRQHandler, 3)
+                                    134 ; genLabel
+                                    135 ;	-----------------------------------------
+                                    136 ;	 function EXTI_PORTA_IRQHandler
+                                    137 ;	-----------------------------------------
+                                    138 ;	Register assignment is optimal.
+                                    139 ;	Stack space usage: 0 bytes.
+      000004                        140 _EXTI_PORTA_IRQHandler:
+                                    141 ;	src/stm8s_it.c: 121: }
+                                    142 ; genLabel
+      000004                        143 00101$:
+                                    144 ; genEndFunction
+      000004 80               [11]  145 	iret
+                                    146 ;	src/stm8s_it.c: 128: INTERRUPT_HANDLER(EXTI_PORTB_IRQHandler, 4)
+                                    147 ; genLabel
+                                    148 ;	-----------------------------------------
+                                    149 ;	 function EXTI_PORTB_IRQHandler
+                                    150 ;	-----------------------------------------
+                                    151 ;	Register assignment is optimal.
+                                    152 ;	Stack space usage: 0 bytes.
+      000005                        153 _EXTI_PORTB_IRQHandler:
+                                    154 ;	src/stm8s_it.c: 133: }
+                                    155 ; genLabel
+      000005                        156 00101$:
+                                    157 ; genEndFunction
+      000005 80               [11]  158 	iret
+                                    159 ;	src/stm8s_it.c: 140: INTERRUPT_HANDLER(EXTI_PORTC_IRQHandler, 5)
+                                    160 ; genLabel
+                                    161 ;	-----------------------------------------
+                                    162 ;	 function EXTI_PORTC_IRQHandler
+                                    163 ;	-----------------------------------------
+                                    164 ;	Register assignment is optimal.
+                                    165 ;	Stack space usage: 0 bytes.
+      000006                        166 _EXTI_PORTC_IRQHandler:
+                                    167 ;	src/stm8s_it.c: 145: }
+                                    168 ; genLabel
+      000006                        169 00101$:
+                                    170 ; genEndFunction
+      000006 80               [11]  171 	iret
+                                    172 ;	src/stm8s_it.c: 152: INTERRUPT_HANDLER(EXTI_PORTD_IRQHandler, 6)
+                                    173 ; genLabel
+                                    174 ;	-----------------------------------------
+                                    175 ;	 function EXTI_PORTD_IRQHandler
+                                    176 ;	-----------------------------------------
+                                    177 ;	Register assignment is optimal.
+                                    178 ;	Stack space usage: 0 bytes.
+      000007                        179 _EXTI_PORTD_IRQHandler:
+                                    180 ;	src/stm8s_it.c: 157: }
+                                    181 ; genLabel
+      000007                        182 00101$:
+                                    183 ; genEndFunction
+      000007 80               [11]  184 	iret
+                                    185 ;	src/stm8s_it.c: 164: INTERRUPT_HANDLER(EXTI_PORTE_IRQHandler, 7)
+                                    186 ; genLabel
+                                    187 ;	-----------------------------------------
+                                    188 ;	 function EXTI_PORTE_IRQHandler
+                                    189 ;	-----------------------------------------
+                                    190 ;	Register assignment is optimal.
+                                    191 ;	Stack space usage: 0 bytes.
+      000008                        192 _EXTI_PORTE_IRQHandler:
+                                    193 ;	src/stm8s_it.c: 169: }
+                                    194 ; genLabel
+      000008                        195 00101$:
+                                    196 ; genEndFunction
+      000008 80               [11]  197 	iret
+                                    198 ;	src/stm8s_it.c: 190: INTERRUPT_HANDLER(CAN_RX_IRQHandler, 8)
+                                    199 ; genLabel
+                                    200 ;	-----------------------------------------
+                                    201 ;	 function CAN_RX_IRQHandler
+                                    202 ;	-----------------------------------------
+                                    203 ;	Register assignment is optimal.
+                                    204 ;	Stack space usage: 0 bytes.
+      000009                        205 _CAN_RX_IRQHandler:
+                                    206 ;	src/stm8s_it.c: 195: }
+                                    207 ; genLabel
+      000009                        208 00101$:
+                                    209 ; genEndFunction
+      000009 80               [11]  210 	iret
+                                    211 ;	src/stm8s_it.c: 202: INTERRUPT_HANDLER(CAN_TX_IRQHandler, 9)
+                                    212 ; genLabel
+                                    213 ;	-----------------------------------------
+                                    214 ;	 function CAN_TX_IRQHandler
+                                    215 ;	-----------------------------------------
+                                    216 ;	Register assignment is optimal.
+                                    217 ;	Stack space usage: 0 bytes.
+      00000A                        218 _CAN_TX_IRQHandler:
+                                    219 ;	src/stm8s_it.c: 207: }
+                                    220 ; genLabel
+      00000A                        221 00101$:
+                                    222 ; genEndFunction
+      00000A 80               [11]  223 	iret
+                                    224 ;	src/stm8s_it.c: 215: INTERRUPT_HANDLER(SPI_IRQHandler, 10)
+                                    225 ; genLabel
+                                    226 ;	-----------------------------------------
+                                    227 ;	 function SPI_IRQHandler
+                                    228 ;	-----------------------------------------
+                                    229 ;	Register assignment is optimal.
+                                    230 ;	Stack space usage: 0 bytes.
+      00000B                        231 _SPI_IRQHandler:
+                                    232 ;	src/stm8s_it.c: 220: }
+                                    233 ; genLabel
+      00000B                        234 00101$:
+                                    235 ; genEndFunction
+      00000B 80               [11]  236 	iret
+                                    237 ;	src/stm8s_it.c: 227: INTERRUPT_HANDLER(TIM1_UPD_OVF_TRG_BRK_IRQHandler, 11)
+                                    238 ; genLabel
+                                    239 ;	-----------------------------------------
+                                    240 ;	 function TIM1_UPD_OVF_TRG_BRK_IRQHandler
+                                    241 ;	-----------------------------------------
+                                    242 ;	Register assignment is optimal.
+                                    243 ;	Stack space usage: 0 bytes.
+      00000C                        244 _TIM1_UPD_OVF_TRG_BRK_IRQHandler:
+                                    245 ;	src/stm8s_it.c: 232: }
+                                    246 ; genLabel
+      00000C                        247 00101$:
+                                    248 ; genEndFunction
+      00000C 80               [11]  249 	iret
+                                    250 ;	src/stm8s_it.c: 239: INTERRUPT_HANDLER(TIM1_CAP_COM_IRQHandler, 12)
+                                    251 ; genLabel
+                                    252 ;	-----------------------------------------
+                                    253 ;	 function TIM1_CAP_COM_IRQHandler
+                                    254 ;	-----------------------------------------
+                                    255 ;	Register assignment is optimal.
+                                    256 ;	Stack space usage: 0 bytes.
+      00000D                        257 _TIM1_CAP_COM_IRQHandler:
+                                    258 ;	src/stm8s_it.c: 244: }
+                                    259 ; genLabel
+      00000D                        260 00101$:
+                                    261 ; genEndFunction
+      00000D 80               [11]  262 	iret
+                                    263 ;	src/stm8s_it.c: 276: INTERRUPT_HANDLER(TIM2_UPD_OVF_BRK_IRQHandler, 13)
+                                    264 ; genLabel
+                                    265 ;	-----------------------------------------
+                                    266 ;	 function TIM2_UPD_OVF_BRK_IRQHandler
+                                    267 ;	-----------------------------------------
+                                    268 ;	Register assignment is optimal.
+                                    269 ;	Stack space usage: 0 bytes.
+      00000E                        270 _TIM2_UPD_OVF_BRK_IRQHandler:
+                                    271 ;	src/stm8s_it.c: 281: }
+                                    272 ; genLabel
+      00000E                        273 00101$:
+                                    274 ; genEndFunction
+      00000E 80               [11]  275 	iret
+                                    276 ;	src/stm8s_it.c: 288: INTERRUPT_HANDLER(TIM2_CAP_COM_IRQHandler, 14)
+                                    277 ; genLabel
+                                    278 ;	-----------------------------------------
+                                    279 ;	 function TIM2_CAP_COM_IRQHandler
+                                    280 ;	-----------------------------------------
+                                    281 ;	Register assignment is optimal.
+                                    282 ;	Stack space usage: 0 bytes.
+      00000F                        283 _TIM2_CAP_COM_IRQHandler:
+                                    284 ;	src/stm8s_it.c: 293: }
+                                    285 ; genLabel
+      00000F                        286 00101$:
+                                    287 ; genEndFunction
+      00000F 80               [11]  288 	iret
+                                    289 ;	src/stm8s_it.c: 303: INTERRUPT_HANDLER(TIM3_UPD_OVF_BRK_IRQHandler, 15)
+                                    290 ; genLabel
+                                    291 ;	-----------------------------------------
+                                    292 ;	 function TIM3_UPD_OVF_BRK_IRQHandler
+                                    293 ;	-----------------------------------------
+                                    294 ;	Register assignment is optimal.
+                                    295 ;	Stack space usage: 0 bytes.
+      000010                        296 _TIM3_UPD_OVF_BRK_IRQHandler:
+                                    297 ;	Reset bit 6 of reg CC. Hardware bug workaround.
+      000010 62               [ 2]  298 	div	x, a
+                                    299 ;	src/stm8s_it.c: 305: TIM3_ClearFlag(TIM3_FLAG_UPDATE);
+                                    300 ; genSend
+      000011 5F               [ 1]  301 	clrw	x
+      000012 5C               [ 1]  302 	incw	x
+                                    303 ; genCall
+      000013 CDr00r00         [ 4]  304 	call	_TIM3_ClearFlag
+                                    305 ;	src/stm8s_it.c: 306: if (ledpointer ==0){
+                                    306 ; genIfx
+      000016 72 5Du00u00      [ 1]  307 	tnz	_ledpointer+0
+      00001A 27 03            [ 1]  308 	jreq	00130$
+      00001C CCr00r2F         [ 2]  309 	jp	00102$
+      00001F                        310 00130$:
+                                    311 ;	src/stm8s_it.c: 307: REVERSE(SB_LED1);
+                                    312 ; genSend
+      00001F A6 80            [ 1]  313 	ld	a, #0x80
+                                    314 ; genSend
+      000021 AE 50 05         [ 2]  315 	ldw	x, #0x5005
+                                    316 ; genCall
+      000024 CDr00r00         [ 4]  317 	call	_GPIO_WriteReverse
+                                    318 ;	src/stm8s_it.c: 308: HIGH(SB_LED3);
+                                    319 ; genSend
+      000027 A6 20            [ 1]  320 	ld	a, #0x20
+                                    321 ; genSend
+      000029 AE 50 05         [ 2]  322 	ldw	x, #0x5005
+                                    323 ; genCall
+      00002C CDr00r00         [ 4]  324 	call	_GPIO_WriteHigh
+                                    325 ; genLabel
+      00002F                        326 00102$:
+                                    327 ;	src/stm8s_it.c: 310: if (ledpointer ==1){
+                                    328 ; genCmpEQorNE
+      00002F C6u00u00         [ 1]  329 	ld	a, _ledpointer+0
+      000032 4A               [ 1]  330 	dec	a
+      000033 26 03            [ 1]  331 	jrne	00132$
+      000035 CCr00r3B         [ 2]  332 	jp	00133$
+      000038                        333 00132$:
+      000038 CCr00r4B         [ 2]  334 	jp	00104$
+      00003B                        335 00133$:
+                                    336 ; skipping generated iCode
+                                    337 ;	src/stm8s_it.c: 311: REVERSE(SB_LED2);
+                                    338 ; genSend
+      00003B A6 40            [ 1]  339 	ld	a, #0x40
+                                    340 ; genSend
+      00003D AE 50 05         [ 2]  341 	ldw	x, #0x5005
+                                    342 ; genCall
+      000040 CDr00r00         [ 4]  343 	call	_GPIO_WriteReverse
+                                    344 ;	src/stm8s_it.c: 312: HIGH(SB_LED1);
+                                    345 ; genSend
+      000043 A6 80            [ 1]  346 	ld	a, #0x80
+                                    347 ; genSend
+      000045 AE 50 05         [ 2]  348 	ldw	x, #0x5005
+                                    349 ; genCall
+      000048 CDr00r00         [ 4]  350 	call	_GPIO_WriteHigh
+                                    351 ; genLabel
+      00004B                        352 00104$:
+                                    353 ;	src/stm8s_it.c: 314: if (ledpointer ==2){
+                                    354 ; genCmpEQorNE
+      00004B C6u00u00         [ 1]  355 	ld	a, _ledpointer+0
+      00004E A1 02            [ 1]  356 	cp	a, #0x02
+      000050 26 03            [ 1]  357 	jrne	00135$
+      000052 CCr00r58         [ 2]  358 	jp	00136$
+      000055                        359 00135$:
+      000055 CCr00r68         [ 2]  360 	jp	00107$
+      000058                        361 00136$:
+                                    362 ; skipping generated iCode
+                                    363 ;	src/stm8s_it.c: 315: REVERSE(SB_LED3);
+                                    364 ; genSend
+      000058 A6 20            [ 1]  365 	ld	a, #0x20
+                                    366 ; genSend
+      00005A AE 50 05         [ 2]  367 	ldw	x, #0x5005
+                                    368 ; genCall
+      00005D CDr00r00         [ 4]  369 	call	_GPIO_WriteReverse
+                                    370 ;	src/stm8s_it.c: 316: HIGH(SB_LED2);
+                                    371 ; genSend
+      000060 A6 40            [ 1]  372 	ld	a, #0x40
+                                    373 ; genSend
+      000062 AE 50 05         [ 2]  374 	ldw	x, #0x5005
+                                    375 ; genCall
+      000065 CDr00r00         [ 4]  376 	call	_GPIO_WriteHigh
+                                    377 ; genLabel
+      000068                        378 00107$:
+                                    379 ;	src/stm8s_it.c: 318: }
+                                    380 ; genEndFunction
+      000068 80               [11]  381 	iret
+                                    382 ;	src/stm8s_it.c: 325: INTERRUPT_HANDLER(TIM3_CAP_COM_IRQHandler, 16)
+                                    383 ; genLabel
+                                    384 ;	-----------------------------------------
+                                    385 ;	 function TIM3_CAP_COM_IRQHandler
+                                    386 ;	-----------------------------------------
+                                    387 ;	Register assignment is optimal.
+                                    388 ;	Stack space usage: 0 bytes.
+      000069                        389 _TIM3_CAP_COM_IRQHandler:
+                                    390 ;	src/stm8s_it.c: 330: }
+                                    391 ; genLabel
+      000069                        392 00101$:
+                                    393 ; genEndFunction
+      000069 80               [11]  394 	iret
+                                    395 ;	src/stm8s_it.c: 340: INTERRUPT_HANDLER(UART1_TX_IRQHandler, 17)
+                                    396 ; genLabel
+                                    397 ;	-----------------------------------------
+                                    398 ;	 function UART1_TX_IRQHandler
+                                    399 ;	-----------------------------------------
+                                    400 ;	Register assignment is optimal.
+                                    401 ;	Stack space usage: 0 bytes.
+      00006A                        402 _UART1_TX_IRQHandler:
+                                    403 ;	src/stm8s_it.c: 345: }
+                                    404 ; genLabel
+      00006A                        405 00101$:
+                                    406 ; genEndFunction
+      00006A 80               [11]  407 	iret
+                                    408 ;	src/stm8s_it.c: 352: INTERRUPT_HANDLER(UART1_RX_IRQHandler, 18)
+                                    409 ; genLabel
+                                    410 ;	-----------------------------------------
+                                    411 ;	 function UART1_RX_IRQHandler
+                                    412 ;	-----------------------------------------
+                                    413 ;	Register assignment is optimal.
+                                    414 ;	Stack space usage: 0 bytes.
+      00006B                        415 _UART1_RX_IRQHandler:
+                                    416 ;	src/stm8s_it.c: 357: }
+                                    417 ; genLabel
+      00006B                        418 00101$:
+                                    419 ; genEndFunction
+      00006B 80               [11]  420 	iret
+                                    421 ;	src/stm8s_it.c: 365: INTERRUPT_HANDLER(I2C_IRQHandler, 19)
+                                    422 ; genLabel
+                                    423 ;	-----------------------------------------
+                                    424 ;	 function I2C_IRQHandler
+                                    425 ;	-----------------------------------------
+                                    426 ;	Register assignment is optimal.
+                                    427 ;	Stack space usage: 0 bytes.
+      00006C                        428 _I2C_IRQHandler:
+                                    429 ;	src/stm8s_it.c: 370: }
+                                    430 ; genLabel
+      00006C                        431 00101$:
+                                    432 ; genEndFunction
+      00006C 80               [11]  433 	iret
+                                    434 ;	src/stm8s_it.c: 404: INTERRUPT_HANDLER(UART3_TX_IRQHandler, 20)
+                                    435 ; genLabel
+                                    436 ;	-----------------------------------------
+                                    437 ;	 function UART3_TX_IRQHandler
+                                    438 ;	-----------------------------------------
+                                    439 ;	Register assignment is optimal.
+                                    440 ;	Stack space usage: 0 bytes.
+      00006D                        441 _UART3_TX_IRQHandler:
+                                    442 ;	src/stm8s_it.c: 409: }
+                                    443 ; genLabel
+      00006D                        444 00101$:
+                                    445 ; genEndFunction
+      00006D 80               [11]  446 	iret
+                                    447 ;	src/stm8s_it.c: 416: INTERRUPT_HANDLER(UART3_RX_IRQHandler, 21)
+                                    448 ; genLabel
+                                    449 ;	-----------------------------------------
+                                    450 ;	 function UART3_RX_IRQHandler
+                                    451 ;	-----------------------------------------
+                                    452 ;	Register assignment is optimal.
+                                    453 ;	Stack space usage: 0 bytes.
+      00006E                        454 _UART3_RX_IRQHandler:
+                                    455 ;	src/stm8s_it.c: 421: }
+                                    456 ; genLabel
+      00006E                        457 00101$:
+                                    458 ; genEndFunction
+      00006E 80               [11]  459 	iret
+                                    460 ;	src/stm8s_it.c: 430: INTERRUPT_HANDLER(ADC2_IRQHandler, 22)
+                                    461 ; genLabel
+                                    462 ;	-----------------------------------------
+                                    463 ;	 function ADC2_IRQHandler
+                                    464 ;	-----------------------------------------
+                                    465 ;	Register assignment is optimal.
+                                    466 ;	Stack space usage: 0 bytes.
+      00006F                        467 _ADC2_IRQHandler:
+                                    468 ;	src/stm8s_it.c: 436: return;
+                                    469 ; genReturn
+                                    470 ; genLabel
+      00006F                        471 00101$:
+                                    472 ;	src/stm8s_it.c: 438: }
+                                    473 ; genEndFunction
+      00006F 80               [11]  474 	iret
+                                    475 ;	src/stm8s_it.c: 487: INTERRUPT_HANDLER(TIM4_UPD_OVF_IRQHandler, 23)
+                                    476 ; genLabel
+                                    477 ;	-----------------------------------------
+                                    478 ;	 function TIM4_UPD_OVF_IRQHandler
+                                    479 ;	-----------------------------------------
+                                    480 ;	Register assignment might be sub-optimal.
+                                    481 ;	Stack space usage: 0 bytes.
+      000070                        482 _TIM4_UPD_OVF_IRQHandler:
+                                    483 ;	Reset bit 6 of reg CC. Hardware bug workaround.
+      000070 62               [ 2]  484 	div	x, a
+                                    485 ;	src/stm8s_it.c: 489: TIM4_ClearFlag(TIM4_FLAG_UPDATE);
+                                    486 ; genSend
+      000071 A6 01            [ 1]  487 	ld	a, #0x01
+                                    488 ; genCall
+      000073 CDr00r00         [ 4]  489 	call	_TIM4_ClearFlag
+                                    490 ;	src/stm8s_it.c: 490: miliseconds++;
+                                    491 ; genAssign
+      000076 CEu00u02         [ 2]  492 	ldw	x, _miliseconds+2
+      000079 90 CEu00u00      [ 2]  493 	ldw	y, _miliseconds+0
+                                    494 ; genPlus
+      00007D 5C               [ 1]  495 	incw	x
+      00007E 26 02            [ 1]  496 	jrne	00103$
+      000080 90 5C            [ 1]  497 	incw	y
+      000082                        498 00103$:
+                                    499 ; genAssign
+      000082 CFu00u02         [ 2]  500 	ldw	_miliseconds+2, x
+      000085 90 CFu00u00      [ 2]  501 	ldw	_miliseconds+0, y
+                                    502 ; genLabel
+      000089                        503 00101$:
+                                    504 ;	src/stm8s_it.c: 491: }
+                                    505 ; genEndFunction
+      000089 80               [11]  506 	iret
+                                    507 ;	src/stm8s_it.c: 499: INTERRUPT_HANDLER(EEPROM_EEC_IRQHandler, 24)
+                                    508 ; genLabel
+                                    509 ;	-----------------------------------------
+                                    510 ;	 function EEPROM_EEC_IRQHandler
+                                    511 ;	-----------------------------------------
+                                    512 ;	Register assignment is optimal.
+                                    513 ;	Stack space usage: 0 bytes.
+      00008A                        514 _EEPROM_EEC_IRQHandler:
+                                    515 ;	src/stm8s_it.c: 504: }
+                                    516 ; genLabel
+      00008A                        517 00101$:
+                                    518 ; genEndFunction
+      00008A 80               [11]  519 	iret
+                                    520 	.area CODE
+                                    521 	.area CONST
+                                    522 	.area INITIALIZER
+                                    523 	.area CABS (ABS)
